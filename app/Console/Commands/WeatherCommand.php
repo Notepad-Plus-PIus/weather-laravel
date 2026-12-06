@@ -17,7 +17,7 @@ class WeatherCommand extends Command
      */
     public function handle()
     {
-
+        // Получение аргумента города из командной строки или запрос ввода у пользователя
         $city = $this->argument('city') ?? text('Введите название города');
         // Поиск города
         $geo = Http::get('https://geocoding-api.open-meteo.com/v1/search', [
